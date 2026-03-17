@@ -1,0 +1,7 @@
+{
+  "values": [
+    "#minecraft:air",
+    "#fluidstator:liquid_flowable_bedrock",
+    "#fluidstator:liquid_flowable_console"
+  ]
+}
